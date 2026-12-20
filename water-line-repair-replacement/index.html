@@ -16,9 +16,34 @@
 <link href="/img/favicon-16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/img/favicon-180.png" rel="apple-touch-icon" sizes="180x180"/>
 <link href="/img/favicon-192.png" rel="icon" sizes="192x192" type="image/png"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&amp;family=Karla:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="/css/main.css" rel="stylesheet"/>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="service-hero-mobile-layout">
+.service-hero-early-call { display: none; }
+.service-hero-early-call.service-hero-call-all { display: block; margin-block: .65rem 1rem; }
+@media (max-width: 600px) { .service-hero-early-call { display: block; margin-block: .65rem 1rem; } }
+.service-hero-early-call > a { max-inline-size: 100%; }
+.service-hero-early-call > .intake-call-default { display: inline-flex; align-items: center; min-height: 44px; padding: .55rem 1rem; background: #203f50; color: white; border: 2px solid white; border-radius: .5rem; text-decoration: none; font: inherit; font-weight: 700; }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -53,6 +78,8 @@
 <div>
 <div class="crumb"><a href="/">Home</a> / <a href="/plumbing-services/">Services</a> / Water Line Repair &amp; Replacement</div>
 <h1>Water Line Repair &amp; Replacement in Alpharetta, GA</h1>
+<div class="service-hero-early-call"><a class="btn mint icon-tel" href="tel:+17702144545">Call (770) 214-4545</a></div>
+<p class="service-hero-intake">When you call, tell us when the pressure dropped and whether you see wet ground along the water line.</p>
 <p>The water line running from the meter or curb stop to your house is a different job from indoor plumbing. We repair or replace this main service line, trenchless where the site allows it.</p>
 <p>If you're planning a driveway or landscaping project, it's worth having us confirm your service line's exact path first, so the work doesn't accidentally damage it later.</p><div class="cta-row"><a class="btn mint icon-tel" href="tel:+17702144545">(770) 214-4545</a></div>
 <div class="chips"><span class="chip">Trenchless option available</span><span class="chip">Meter-to-house scope</span></div>
@@ -66,6 +93,26 @@
 </div>
 </div>
 </div></div>
+
+<section class="sec leadsmart-band"><div class="wrap">
+<section class="leadsmart-intake" id="leadsmart-intake-e2" aria-labelledby="leadsmart-intake-e2-title">
+<h2 id="leadsmart-intake-e2-title">Water service line leaks and pressure changes</h2>
+<p>Call about a main water line leak, sudden loss of water pressure or no running water at any tap. Note whether the pressure is low or high at every fixture, and whether a noisy pipe bangs when a tap or appliance shuts off. Water hammer, a fixture fault and a service-line leak need different checks; mention wet ground near the meter if you see it.</p>
+</section>
+
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Want to talk through the plumbing problem?</strong><p class="body-dispatch-text">Tell us what is affected, when the problem started and the ZIP code for the job.</p></div><a class="body-dispatch-call" href="tel:+17702144545">Call (770) 214-4545</a></section>
+<section class="leadsmart-intake" id="leadsmart-intake-w0" aria-labelledby="leadsmart-intake-w0-title">
+<h2 id="leadsmart-intake-w0-title">Water service line installation or replacement</h2>
+<p>Say whether you need a new water service, have a failed line or need suspected lead material identified. Note where the meter and house shutoff are if known. Trenchless work and open excavation have different access requirements; some work at the meter or public connection may be the utility&#x27;s responsibility.</p>
+</section>
+
+<section class="leadsmart-intake" id="leadsmart-intake-w1" aria-labelledby="leadsmart-intake-w1-title">
+<h2 id="leadsmart-intake-w1-title">Water pressure regulator replacement and shutoff valves</h2>
+<p>For a pressure regulator replacement, say whether pressure changed at one fixture or throughout the home. For a new shutoff valve or one that will not close, describe where it sits compared with the meter. A regulator and a shutoff have different jobs; a pressure reading can help the plumber sort them out.</p>
+<p>Watts and Cash Acme are examples of pressure regulator brands. If a regulator is already installed and its label is visible, say what you see and whether the pressure changed at one fixture or everywhere.</p>
+</section>
+</div></section>
 <section class="sec"><div class="wrap twocol">
 <div>
 <div class="kick">Benefits</div><h2 class="section-h2">Why Alpharetta Homes Choose Us</h2>
