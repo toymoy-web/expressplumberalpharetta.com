@@ -282,3 +282,7 @@ h2.map-h{font-size:28px;margin:10px 0 6px}
 @media(max-width:600px){
   .cards,.why,.rel,.areas-grid,.blog-list,.boxgrid,.steps,.steps.steps-4{grid-template-columns:1fr}
 }
+
+/* Mobile menu trigger keyboard focus. */
+#hamburgerBtn[data-menu-2a]:focus-visible{outline:2px solid #251f21;outline-offset:2px}
+#hamburgerBtn[data-menu-2a]{min-width:44px;min-height:44px;box-sizing:border-box}
